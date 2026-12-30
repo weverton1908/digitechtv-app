@@ -1,7 +1,585 @@
 {
   "ok": true,
   "data": "2026-12-30",
-  "total": 0,
-  "events": [],
-  "itens": []
+  "total": 32,
+  "events": [
+    {
+      "horario": "16:30",
+      "partida": "Coventry City x Brentford",
+      "strHomeTeam": "Coventry City",
+      "strAwayTeam": "Brentford",
+      "strTime": "19:30:00",
+      "strLeague": "Premier League",
+      "prioridade": true
+    },
+    {
+      "horario": "16:30",
+      "partida": "Crystal Palace x AFC Bournemouth",
+      "strHomeTeam": "Crystal Palace",
+      "strAwayTeam": "AFC Bournemouth",
+      "strTime": "19:30:00",
+      "strLeague": "Premier League",
+      "prioridade": true
+    },
+    {
+      "horario": "16:30",
+      "partida": "Fulham x Arsenal",
+      "strHomeTeam": "Fulham",
+      "strAwayTeam": "Arsenal",
+      "strTime": "19:30:00",
+      "strLeague": "Premier League",
+      "prioridade": true
+    },
+    {
+      "horario": "16:30",
+      "partida": "Manchester United x Sunderland",
+      "strHomeTeam": "Manchester United",
+      "strAwayTeam": "Sunderland",
+      "strTime": "19:30:00",
+      "strLeague": "Premier League",
+      "prioridade": true
+    },
+    {
+      "horario": "16:30",
+      "partida": "Newcastle United x Nottingham Forest",
+      "strHomeTeam": "Newcastle United",
+      "strAwayTeam": "Nottingham Forest",
+      "strTime": "19:30:00",
+      "strLeague": "Premier League",
+      "prioridade": true
+    },
+    {
+      "horario": "17:15",
+      "partida": "Aston Villa x Liverpool",
+      "strHomeTeam": "Aston Villa",
+      "strAwayTeam": "Liverpool",
+      "strTime": "20:15:00",
+      "strLeague": "Premier League",
+      "prioridade": true
+    },
+    {
+      "horario": "17:15",
+      "partida": "Ipswich Town x Chelsea",
+      "strHomeTeam": "Ipswich Town",
+      "strAwayTeam": "Chelsea",
+      "strTime": "20:15:00",
+      "strLeague": "Premier League",
+      "prioridade": true
+    },
+    {
+      "horario": "17:15",
+      "partida": "Estoril x Alverca",
+      "strHomeTeam": "Estoril",
+      "strAwayTeam": "Alverca",
+      "strTime": "20:15:00",
+      "strLeague": "Liga Portugal",
+      "prioridade": true
+    },
+    {
+      "horario": "10:00",
+      "partida": "Juventude x Hercílio Luz",
+      "strHomeTeam": "Juventude",
+      "strAwayTeam": "Hercílio Luz",
+      "strTime": "13:00:00",
+      "strLeague": "Amistoso Internacional",
+      "prioridade": false
+    },
+    {
+      "horario": "15:00",
+      "partida": "América Mineiro x Democrata SL",
+      "strHomeTeam": "América Mineiro",
+      "strAwayTeam": "Democrata SL",
+      "strTime": "18:00:00",
+      "strLeague": "Amistoso Internacional",
+      "prioridade": false
+    },
+    {
+      "horario": "15:00",
+      "partida": "Tijuana x FC Juárez",
+      "strHomeTeam": "Tijuana",
+      "strAwayTeam": "FC Juárez",
+      "strTime": "18:00:00",
+      "strLeague": "Amistoso Internacional",
+      "prioridade": false
+    },
+    {
+      "horario": "15:15",
+      "partida": "CSA x América SE",
+      "strHomeTeam": "CSA",
+      "strAwayTeam": "América SE",
+      "strTime": "18:15:00",
+      "strLeague": "Amistoso Internacional",
+      "prioridade": false
+    },
+    {
+      "horario": "15:30",
+      "partida": "Botafogo PB x Santa Cruz de Natal",
+      "strHomeTeam": "Botafogo PB",
+      "strAwayTeam": "Santa Cruz de Natal",
+      "strTime": "18:30:00",
+      "strLeague": "Amistoso Internacional",
+      "prioridade": false
+    },
+    {
+      "horario": "16:00",
+      "partida": "Sampaio Corrêa x Maranhao",
+      "strHomeTeam": "Sampaio Corrêa",
+      "strAwayTeam": "Maranhao",
+      "strTime": "19:00:00",
+      "strLeague": "Amistoso Internacional",
+      "prioridade": false
+    },
+    {
+      "horario": "16:45",
+      "partida": "Aberdeen x Motherwell",
+      "strHomeTeam": "Aberdeen",
+      "strAwayTeam": "Motherwell",
+      "strTime": "19:45:00",
+      "strLeague": "Premiership (Escócia)",
+      "prioridade": false
+    },
+    {
+      "horario": "16:45",
+      "partida": "Dundee United x Celtic",
+      "strHomeTeam": "Dundee United",
+      "strAwayTeam": "Celtic",
+      "strTime": "19:45:00",
+      "strLeague": "Premiership (Escócia)",
+      "prioridade": false
+    },
+    {
+      "horario": "16:45",
+      "partida": "Hibernian x St Mirren",
+      "strHomeTeam": "Hibernian",
+      "strAwayTeam": "St Mirren",
+      "strTime": "19:45:00",
+      "strLeague": "Premiership (Escócia)",
+      "prioridade": false
+    },
+    {
+      "horario": "16:45",
+      "partida": "Kilmarnock x Falkirk",
+      "strHomeTeam": "Kilmarnock",
+      "strAwayTeam": "Falkirk",
+      "strTime": "19:45:00",
+      "strLeague": "Premiership (Escócia)",
+      "prioridade": false
+    },
+    {
+      "horario": "16:45",
+      "partida": "Rangers x Dundee",
+      "strHomeTeam": "Rangers",
+      "strAwayTeam": "Dundee",
+      "strTime": "19:45:00",
+      "strLeague": "Premiership (Escócia)",
+      "prioridade": false
+    },
+    {
+      "horario": "16:45",
+      "partida": "St Johnstone x Heart of Midlothian",
+      "strHomeTeam": "St Johnstone",
+      "strAwayTeam": "Heart of Midlothian",
+      "strTime": "19:45:00",
+      "strLeague": "Premiership (Escócia)",
+      "prioridade": false
+    },
+    {
+      "horario": "17:00",
+      "partida": "América x Santos",
+      "strHomeTeam": "América",
+      "strAwayTeam": "Santos",
+      "strTime": "20:00:00",
+      "strLeague": "Amistoso Internacional",
+      "prioridade": false
+    },
+    {
+      "horario": "17:00",
+      "partida": "Anápolis x Ceilândia",
+      "strHomeTeam": "Anápolis",
+      "strAwayTeam": "Ceilândia",
+      "strTime": "20:00:00",
+      "strLeague": "Amistoso Internacional",
+      "prioridade": false
+    },
+    {
+      "horario": "17:00",
+      "partida": "ASA x Guarany SE",
+      "strHomeTeam": "ASA",
+      "strAwayTeam": "Guarany SE",
+      "strTime": "20:00:00",
+      "strLeague": "Amistoso Internacional",
+      "prioridade": false
+    },
+    {
+      "horario": "17:00",
+      "partida": "Caxias do Sul x Passo Fundo",
+      "strHomeTeam": "Caxias do Sul",
+      "strAwayTeam": "Passo Fundo",
+      "strTime": "20:00:00",
+      "strLeague": "Amistoso Internacional",
+      "prioridade": false
+    },
+    {
+      "horario": "17:00",
+      "partida": "Goiás x Aparecidense",
+      "strHomeTeam": "Goiás",
+      "strAwayTeam": "Aparecidense",
+      "strTime": "20:00:00",
+      "strLeague": "Amistoso Internacional",
+      "prioridade": false
+    },
+    {
+      "horario": "17:00",
+      "partida": "Goiatuba EC x SE Gama",
+      "strHomeTeam": "Goiatuba EC",
+      "strAwayTeam": "SE Gama",
+      "strTime": "20:00:00",
+      "strLeague": "Amistoso Internacional",
+      "prioridade": false
+    },
+    {
+      "horario": "17:00",
+      "partida": "Ponte Preta x Uniao Barbarense",
+      "strHomeTeam": "Ponte Preta",
+      "strAwayTeam": "Uniao Barbarense",
+      "strTime": "20:00:00",
+      "strLeague": "Amistoso Internacional",
+      "prioridade": false
+    },
+    {
+      "horario": "17:00",
+      "partida": "Tigres UANL x Club Jaiba Brava",
+      "strHomeTeam": "Tigres UANL",
+      "strAwayTeam": "Club Jaiba Brava",
+      "strTime": "20:00:00",
+      "strLeague": "Amistoso Internacional",
+      "prioridade": false
+    },
+    {
+      "horario": "17:00",
+      "partida": "Uberlândia x CRAC",
+      "strHomeTeam": "Uberlândia",
+      "strAwayTeam": "CRAC",
+      "strTime": "20:00:00",
+      "strLeague": "Amistoso Internacional",
+      "prioridade": false
+    },
+    {
+      "horario": "18:30",
+      "partida": "Ypiranga x São Luiz-RS",
+      "strHomeTeam": "Ypiranga",
+      "strAwayTeam": "São Luiz-RS",
+      "strTime": "21:30:00",
+      "strLeague": "Amistoso Internacional",
+      "prioridade": false
+    },
+    {
+      "horario": "19:00",
+      "partida": "ABC x Campinense PB",
+      "strHomeTeam": "ABC",
+      "strAwayTeam": "Campinense PB",
+      "strTime": "22:00:00",
+      "strLeague": "Amistoso Internacional",
+      "prioridade": false
+    },
+    {
+      "horario": "20:00",
+      "partida": "Treze x Palmeira",
+      "strHomeTeam": "Treze",
+      "strAwayTeam": "Palmeira",
+      "strTime": "23:00:00",
+      "strLeague": "Amistoso Internacional",
+      "prioridade": false
+    }
+  ],
+  "itens": [
+    {
+      "horario": "16:30",
+      "partida": "Coventry City x Brentford",
+      "strHomeTeam": "Coventry City",
+      "strAwayTeam": "Brentford",
+      "strTime": "19:30:00",
+      "strLeague": "Premier League",
+      "prioridade": true
+    },
+    {
+      "horario": "16:30",
+      "partida": "Crystal Palace x AFC Bournemouth",
+      "strHomeTeam": "Crystal Palace",
+      "strAwayTeam": "AFC Bournemouth",
+      "strTime": "19:30:00",
+      "strLeague": "Premier League",
+      "prioridade": true
+    },
+    {
+      "horario": "16:30",
+      "partida": "Fulham x Arsenal",
+      "strHomeTeam": "Fulham",
+      "strAwayTeam": "Arsenal",
+      "strTime": "19:30:00",
+      "strLeague": "Premier League",
+      "prioridade": true
+    },
+    {
+      "horario": "16:30",
+      "partida": "Manchester United x Sunderland",
+      "strHomeTeam": "Manchester United",
+      "strAwayTeam": "Sunderland",
+      "strTime": "19:30:00",
+      "strLeague": "Premier League",
+      "prioridade": true
+    },
+    {
+      "horario": "16:30",
+      "partida": "Newcastle United x Nottingham Forest",
+      "strHomeTeam": "Newcastle United",
+      "strAwayTeam": "Nottingham Forest",
+      "strTime": "19:30:00",
+      "strLeague": "Premier League",
+      "prioridade": true
+    },
+    {
+      "horario": "17:15",
+      "partida": "Aston Villa x Liverpool",
+      "strHomeTeam": "Aston Villa",
+      "strAwayTeam": "Liverpool",
+      "strTime": "20:15:00",
+      "strLeague": "Premier League",
+      "prioridade": true
+    },
+    {
+      "horario": "17:15",
+      "partida": "Ipswich Town x Chelsea",
+      "strHomeTeam": "Ipswich Town",
+      "strAwayTeam": "Chelsea",
+      "strTime": "20:15:00",
+      "strLeague": "Premier League",
+      "prioridade": true
+    },
+    {
+      "horario": "17:15",
+      "partida": "Estoril x Alverca",
+      "strHomeTeam": "Estoril",
+      "strAwayTeam": "Alverca",
+      "strTime": "20:15:00",
+      "strLeague": "Liga Portugal",
+      "prioridade": true
+    },
+    {
+      "horario": "10:00",
+      "partida": "Juventude x Hercílio Luz",
+      "strHomeTeam": "Juventude",
+      "strAwayTeam": "Hercílio Luz",
+      "strTime": "13:00:00",
+      "strLeague": "Amistoso Internacional",
+      "prioridade": false
+    },
+    {
+      "horario": "15:00",
+      "partida": "América Mineiro x Democrata SL",
+      "strHomeTeam": "América Mineiro",
+      "strAwayTeam": "Democrata SL",
+      "strTime": "18:00:00",
+      "strLeague": "Amistoso Internacional",
+      "prioridade": false
+    },
+    {
+      "horario": "15:00",
+      "partida": "Tijuana x FC Juárez",
+      "strHomeTeam": "Tijuana",
+      "strAwayTeam": "FC Juárez",
+      "strTime": "18:00:00",
+      "strLeague": "Amistoso Internacional",
+      "prioridade": false
+    },
+    {
+      "horario": "15:15",
+      "partida": "CSA x América SE",
+      "strHomeTeam": "CSA",
+      "strAwayTeam": "América SE",
+      "strTime": "18:15:00",
+      "strLeague": "Amistoso Internacional",
+      "prioridade": false
+    },
+    {
+      "horario": "15:30",
+      "partida": "Botafogo PB x Santa Cruz de Natal",
+      "strHomeTeam": "Botafogo PB",
+      "strAwayTeam": "Santa Cruz de Natal",
+      "strTime": "18:30:00",
+      "strLeague": "Amistoso Internacional",
+      "prioridade": false
+    },
+    {
+      "horario": "16:00",
+      "partida": "Sampaio Corrêa x Maranhao",
+      "strHomeTeam": "Sampaio Corrêa",
+      "strAwayTeam": "Maranhao",
+      "strTime": "19:00:00",
+      "strLeague": "Amistoso Internacional",
+      "prioridade": false
+    },
+    {
+      "horario": "16:45",
+      "partida": "Aberdeen x Motherwell",
+      "strHomeTeam": "Aberdeen",
+      "strAwayTeam": "Motherwell",
+      "strTime": "19:45:00",
+      "strLeague": "Premiership (Escócia)",
+      "prioridade": false
+    },
+    {
+      "horario": "16:45",
+      "partida": "Dundee United x Celtic",
+      "strHomeTeam": "Dundee United",
+      "strAwayTeam": "Celtic",
+      "strTime": "19:45:00",
+      "strLeague": "Premiership (Escócia)",
+      "prioridade": false
+    },
+    {
+      "horario": "16:45",
+      "partida": "Hibernian x St Mirren",
+      "strHomeTeam": "Hibernian",
+      "strAwayTeam": "St Mirren",
+      "strTime": "19:45:00",
+      "strLeague": "Premiership (Escócia)",
+      "prioridade": false
+    },
+    {
+      "horario": "16:45",
+      "partida": "Kilmarnock x Falkirk",
+      "strHomeTeam": "Kilmarnock",
+      "strAwayTeam": "Falkirk",
+      "strTime": "19:45:00",
+      "strLeague": "Premiership (Escócia)",
+      "prioridade": false
+    },
+    {
+      "horario": "16:45",
+      "partida": "Rangers x Dundee",
+      "strHomeTeam": "Rangers",
+      "strAwayTeam": "Dundee",
+      "strTime": "19:45:00",
+      "strLeague": "Premiership (Escócia)",
+      "prioridade": false
+    },
+    {
+      "horario": "16:45",
+      "partida": "St Johnstone x Heart of Midlothian",
+      "strHomeTeam": "St Johnstone",
+      "strAwayTeam": "Heart of Midlothian",
+      "strTime": "19:45:00",
+      "strLeague": "Premiership (Escócia)",
+      "prioridade": false
+    },
+    {
+      "horario": "17:00",
+      "partida": "América x Santos",
+      "strHomeTeam": "América",
+      "strAwayTeam": "Santos",
+      "strTime": "20:00:00",
+      "strLeague": "Amistoso Internacional",
+      "prioridade": false
+    },
+    {
+      "horario": "17:00",
+      "partida": "Anápolis x Ceilândia",
+      "strHomeTeam": "Anápolis",
+      "strAwayTeam": "Ceilândia",
+      "strTime": "20:00:00",
+      "strLeague": "Amistoso Internacional",
+      "prioridade": false
+    },
+    {
+      "horario": "17:00",
+      "partida": "ASA x Guarany SE",
+      "strHomeTeam": "ASA",
+      "strAwayTeam": "Guarany SE",
+      "strTime": "20:00:00",
+      "strLeague": "Amistoso Internacional",
+      "prioridade": false
+    },
+    {
+      "horario": "17:00",
+      "partida": "Caxias do Sul x Passo Fundo",
+      "strHomeTeam": "Caxias do Sul",
+      "strAwayTeam": "Passo Fundo",
+      "strTime": "20:00:00",
+      "strLeague": "Amistoso Internacional",
+      "prioridade": false
+    },
+    {
+      "horario": "17:00",
+      "partida": "Goiás x Aparecidense",
+      "strHomeTeam": "Goiás",
+      "strAwayTeam": "Aparecidense",
+      "strTime": "20:00:00",
+      "strLeague": "Amistoso Internacional",
+      "prioridade": false
+    },
+    {
+      "horario": "17:00",
+      "partida": "Goiatuba EC x SE Gama",
+      "strHomeTeam": "Goiatuba EC",
+      "strAwayTeam": "SE Gama",
+      "strTime": "20:00:00",
+      "strLeague": "Amistoso Internacional",
+      "prioridade": false
+    },
+    {
+      "horario": "17:00",
+      "partida": "Ponte Preta x Uniao Barbarense",
+      "strHomeTeam": "Ponte Preta",
+      "strAwayTeam": "Uniao Barbarense",
+      "strTime": "20:00:00",
+      "strLeague": "Amistoso Internacional",
+      "prioridade": false
+    },
+    {
+      "horario": "17:00",
+      "partida": "Tigres UANL x Club Jaiba Brava",
+      "strHomeTeam": "Tigres UANL",
+      "strAwayTeam": "Club Jaiba Brava",
+      "strTime": "20:00:00",
+      "strLeague": "Amistoso Internacional",
+      "prioridade": false
+    },
+    {
+      "horario": "17:00",
+      "partida": "Uberlândia x CRAC",
+      "strHomeTeam": "Uberlândia",
+      "strAwayTeam": "CRAC",
+      "strTime": "20:00:00",
+      "strLeague": "Amistoso Internacional",
+      "prioridade": false
+    },
+    {
+      "horario": "18:30",
+      "partida": "Ypiranga x São Luiz-RS",
+      "strHomeTeam": "Ypiranga",
+      "strAwayTeam": "São Luiz-RS",
+      "strTime": "21:30:00",
+      "strLeague": "Amistoso Internacional",
+      "prioridade": false
+    },
+    {
+      "horario": "19:00",
+      "partida": "ABC x Campinense PB",
+      "strHomeTeam": "ABC",
+      "strAwayTeam": "Campinense PB",
+      "strTime": "22:00:00",
+      "strLeague": "Amistoso Internacional",
+      "prioridade": false
+    },
+    {
+      "horario": "20:00",
+      "partida": "Treze x Palmeira",
+      "strHomeTeam": "Treze",
+      "strAwayTeam": "Palmeira",
+      "strTime": "23:00:00",
+      "strLeague": "Amistoso Internacional",
+      "prioridade": false
+    }
+  ]
 }
