@@ -22,8 +22,35 @@ jobs:
           tz_br = timezone(timedelta(hours=-3))
           hoje = datetime.now(tz_br).strftime('%Y-%m-%d')
           host = "www" + ".thesportsdb.com"
-          path = "/api/v1/json/123/eventsday.php?d="
-          url = f"https://{host}{path}{hoje}&s=Soccer"
+
+          # IDs oficiais das principais ligas nacionais e internacionais na TheSportsDB
+          ligas_ids = [
+              "4351", # Brasileirao Serie A
+              "4404", # Brasileirao Serie B
+              "4433", # Copa do Brasil
+              "4429", # CONMEBOL Libertadores
+              "4430", # CONMEBOL Sudamericana
+              "4480", # UEFA Champions League
+              "4481", # UEFA Europa League
+              "5071", # UEFA Conference League
+              "4328", # English Premier League
+              "4329", # English Championship
+              "4482", # FA Cup
+              "4570", # EFL Carabao Cup
+              "4335", # Spanish La Liga
+              "4483", # Copa del Rey
+              "4332", # Italian Serie A
+              "4502", # Coppa Italia
+              "4331", # German Bundesliga
+              "4334", # French Ligue 1
+              "4344", # Portuguese Primeira Liga
+              "4330", # Scottish Premiership
+              "4668", # Saudi Pro League
+              "4346", # American MLS
+              "4350", # Mexican Liga MX
+              "4424", # Argentine Primera Division
+              "4496", # FIFA World Cup / Eliminatorias
+          ]
 
           ligas_prio = [
               "brazil", "brasileir", "serie a", "serie b", "copa do brasil", "supercopa",
@@ -32,44 +59,76 @@ jobs:
               "libertadores", "sudamericana", "sul-americana", "recopa", "copa america",
               "world cup", "eliminatorias", "qualifiers",
               "champions league", "europa league", "conference league",
-              "english premier league", "fa cup", "efl cup", "carabao",
+              "premier league", "fa cup", "efl cup", "carabao",
               "la liga", "copa del rey", "italian serie a", "coppa italia",
-              "bundesliga", "ligue 1", "primeira liga", "saudi", "mls"
+              "bundesliga", "ligue 1", "primeira liga", "saudi", "mls", "premiership"
           ]
 
-          req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 DigitechTV/2.0"})
-          with urllib.request.urlopen(req, timeout=15) as r:
-              data = json.loads(r.read().decode("utf-8"))
+          def buscar_url(url):
+              try:
+                  req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 DigitechTV/2.0"})
+                  with urllib.request.urlopen(req, timeout=12) as r:
+                      return json.loads(r.read().decode("utf-8")).get("events") or []
+              except Exception:
+                  return []
 
-          todos = []
-          for ev in (data.get("events") or []):
-              if ev.get("strHomeTeam") and ev.get("strAwayTeam"):
-                  hora_utc = ev.get("strTime") or "00:00:00"
-                  try:
-                      dt = datetime.strptime(f"{hoje} {hora_utc[:8]}", "%Y-%m-%d %H:%M:%S").replace(tzinfo=timezone.utc)
-                      hora_br = dt.astimezone(tz_br).strftime("%H:%M")
-                  except Exception:
-                      hora_br = "00:00"
-                  liga = ev.get("strLeague") or "Futebol"
-                  prio = any(k in liga.lower() for k in ligas_prio)
-                  todos.append({
-                      "horario": hora_br,
-                      "partida": f"{ev['strHomeTeam']} x {ev['strAwayTeam']}",
-                      "strHomeTeam": ev["strHomeTeam"],
-                      "strAwayTeam": ev["strAwayTeam"],
-                      "strTime": hora_utc,
-                      "strLeague": liga,
-                      "prioridade": prio
-                  })
+          eventos_brutos = {}
 
-          nacionais = [j for j in todos if j["prioridade"]]
-          itens = nacionais if nacionais else todos
-          itens.sort(key=lambda x: x["horario"])
+          # 1. Busca geral do dia (pega amistosos, estaduais e ligas extras)
+          for ev in buscar_url(f"https://{host}/api/v1/json/123/eventsday.php?d={hoje}&s=Soccer"):
+              if ev.get("idEvent"):
+                  eventos_brutos[ev["idEvent"]] = ev
 
-          if itens:
-              saida = {"ok": True, "data": hoje, "total": len(itens), "events": itens, "itens": itens}
-              with open("jogos.json", "w", encoding="utf-8") as f:
-                  json.dump(saida, f, ensure_ascii=False, indent=2)
+          # 2. Busca dedicada por liga para garantir que nenhum jogo grande seja cortado
+          for lid in ligas_ids:
+              for ev in buscar_url(f"https://{host}/api/v1/json/123/eventsnextleague.php?id={lid}"):
+                  if ev.get("dateEvent") == hoje and ev.get("idEvent"):
+                      eventos_brutos[ev["idEvent"]] = ev
+
+          itens = []
+          for ev in eventos_brutos.values():
+              home = ev.get("strHomeTeam")
+              away = ev.get("strAwayTeam")
+              if not (home and away):
+                  continue
+
+              hora_utc = ev.get("strTime") or "00:00:00"
+              data_ev = ev.get("dateEvent") or hoje
+              try:
+                  dt = datetime.strptime(f"{data_ev} {hora_utc[:8]}", "%Y-%m-%d %H:%M:%S").replace(tzinfo=timezone.utc)
+                  dt_br = dt.astimezone(tz_br)
+                  if dt_br.strftime("%Y-%m-%d") != hoje:
+                      continue
+                  hora_br = dt_br.strftime("%H:%M")
+              except Exception:
+                  hora_br = "00:00"
+
+              liga = ev.get("strLeague") or "Futebol"
+              prio = any(k in liga.lower() for k in ligas_prio)
+
+              itens.append({
+                  "horario": hora_br,
+                  "partida": f"{home} x {away}",
+                  "strHomeTeam": home,
+                  "strAwayTeam": away,
+                  "strTime": hora_utc,
+                  "strLeague": liga,
+                  "prioridade": prio
+              })
+
+          # Ordena colocando campeonatos principais primeiro, seguidos do horario
+          itens.sort(key=lambda x: (not x["prioridade"], x["horario"]))
+
+          saida = {
+              "ok": True,
+              "data": hoje,
+              "total": len(itens),
+              "events": itens,
+              "itens": itens
+          }
+          with open("jogos.json", "w", encoding="utf-8") as f:
+              json.dump(saida, f, ensure_ascii=False, indent=2)
+          print(f"Total de jogos salvos para {hoje}: {len(itens)}")
           EOF
       - name: Salvar jogos.json
         run: |
