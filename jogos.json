@@ -104,6 +104,16 @@
       "prioridade": false
     },
     {
+      "horario": "12:00",
+      "partida": "Tigres x Jaiba Brava",
+      "strHomeTeam": "Tigres",
+      "strAwayTeam": "Jaiba Brava",
+      "strTime": "12:00",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/232.png",
+      "prioridade": false
+    },
+    {
       "horario": "15:00",
       "partida": "América-MG x Democrata SL",
       "strHomeTeam": "América-MG",
@@ -121,16 +131,6 @@
       "strTime": "15:00",
       "strLeague": "Amistoso",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10125.png",
-      "prioridade": false
-    },
-    {
-      "horario": "15:00",
-      "partida": "Treze x Palmeira",
-      "strHomeTeam": "Treze",
-      "strAwayTeam": "Palmeira",
-      "strTime": "15:00",
-      "strLeague": "Amistoso",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4902.png",
       "prioridade": false
     },
     {
@@ -255,32 +255,12 @@
     },
     {
       "horario": "17:00",
-      "partida": "Goiatuba x SE Gama",
-      "strHomeTeam": "Goiatuba",
-      "strAwayTeam": "SE Gama",
-      "strTime": "17:00",
-      "strLeague": "Amistoso",
-      "logo": "",
-      "prioridade": false
-    },
-    {
-      "horario": "17:00",
       "partida": "Ponte Preta x Barbarense",
       "strHomeTeam": "Ponte Preta",
       "strAwayTeam": "Barbarense",
       "strTime": "17:00",
       "strLeague": "Amistoso",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3459.png",
-      "prioridade": false
-    },
-    {
-      "horario": "17:00",
-      "partida": "Tigres x Jaiba Brava",
-      "strHomeTeam": "Tigres",
-      "strAwayTeam": "Jaiba Brava",
-      "strTime": "17:00",
-      "strLeague": "Amistoso",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/232.png",
       "prioridade": false
     },
     {
@@ -291,6 +271,16 @@
       "strTime": "18:00",
       "strLeague": "Amistoso",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17131.png",
+      "prioridade": false
+    },
+    {
+      "horario": "18:00",
+      "partida": "Goiatuba x SE Gama",
+      "strHomeTeam": "Goiatuba",
+      "strAwayTeam": "SE Gama",
+      "strTime": "18:00",
+      "strLeague": "Amistoso",
+      "logo": "",
       "prioridade": false
     },
     {
@@ -321,6 +311,16 @@
       "strTime": "19:30",
       "strLeague": "Amistoso",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6196.png",
+      "prioridade": false
+    },
+    {
+      "horario": "20:00",
+      "partida": "Treze x Palmeira",
+      "strHomeTeam": "Treze",
+      "strAwayTeam": "Palmeira",
+      "strTime": "20:00",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4902.png",
       "prioridade": false
     }
   ],
@@ -426,6 +426,16 @@
       "prioridade": false
     },
     {
+      "horario": "12:00",
+      "partida": "Tigres x Jaiba Brava",
+      "strHomeTeam": "Tigres",
+      "strAwayTeam": "Jaiba Brava",
+      "strTime": "12:00",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/232.png",
+      "prioridade": false
+    },
+    {
       "horario": "15:00",
       "partida": "América-MG x Democrata SL",
       "strHomeTeam": "América-MG",
@@ -443,16 +453,6 @@
       "strTime": "15:00",
       "strLeague": "Amistoso",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10125.png",
-      "prioridade": false
-    },
-    {
-      "horario": "15:00",
-      "partida": "Treze x Palmeira",
-      "strHomeTeam": "Treze",
-      "strAwayTeam": "Palmeira",
-      "strTime": "15:00",
-      "strLeague": "Amistoso",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4902.png",
       "prioridade": false
     },
     {
@@ -577,32 +577,12 @@
     },
     {
       "horario": "17:00",
-      "partida": "Goiatuba x SE Gama",
-      "strHomeTeam": "Goiatuba",
-      "strAwayTeam": "SE Gama",
-      "strTime": "17:00",
-      "strLeague": "Amistoso",
-      "logo": "",
-      "prioridade": false
-    },
-    {
-      "horario": "17:00",
       "partida": "Ponte Preta x Barbarense",
       "strHomeTeam": "Ponte Preta",
       "strAwayTeam": "Barbarense",
       "strTime": "17:00",
       "strLeague": "Amistoso",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3459.png",
-      "prioridade": false
-    },
-    {
-      "horario": "17:00",
-      "partida": "Tigres x Jaiba Brava",
-      "strHomeTeam": "Tigres",
-      "strAwayTeam": "Jaiba Brava",
-      "strTime": "17:00",
-      "strLeague": "Amistoso",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/232.png",
       "prioridade": false
     },
     {
@@ -613,6 +593,16 @@
       "strTime": "18:00",
       "strLeague": "Amistoso",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17131.png",
+      "prioridade": false
+    },
+    {
+      "horario": "18:00",
+      "partida": "Goiatuba x SE Gama",
+      "strHomeTeam": "Goiatuba",
+      "strAwayTeam": "SE Gama",
+      "strTime": "18:00",
+      "strLeague": "Amistoso",
+      "logo": "",
       "prioridade": false
     },
     {
@@ -643,6 +633,16 @@
       "strTime": "19:30",
       "strLeague": "Amistoso",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6196.png",
+      "prioridade": false
+    },
+    {
+      "horario": "20:00",
+      "partida": "Treze x Palmeira",
+      "strHomeTeam": "Treze",
+      "strAwayTeam": "Palmeira",
+      "strTime": "20:00",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4902.png",
       "prioridade": false
     }
   ]
