@@ -28,41 +28,60 @@ jobs:
           base_api = f"https://{host}/apis/site/v2/sports/soccer"
 
           ligas = [
-              ("bra.1", "Brasileirão Série A", True),
-              ("bra.2", "Brasileirão Série B", True),
-              ("bra.3", "Brasileirão Série C", True),
+              ("bra.1", "Brasileirão A", True),
+              ("bra.2", "Brasileirão B", True),
+              ("bra.3", "Brasileirão C", True),
               ("bra.copa_do_brasil", "Copa do Brasil", True),
-              ("bra.camp.paulista", "Campeonato Paulista", True),
-              ("bra.camp.carioca", "Campeonato Carioca", True),
-              ("bra.camp.mineiro", "Campeonato Mineiro", True),
-              ("bra.camp.gaucho", "Campeonato Gaúcho", True),
-              ("bra.copa_do_nordeste", "Copa do Nordeste", True),
-              ("conmebol.libertadores", "CONMEBOL Libertadores", True),
-              ("conmebol.sudamericana", "CONMEBOL Sul-Americana", True),
+              ("bra.camp.paulista", "Paulistão", True),
+              ("bra.camp.carioca", "Carioca", True),
+              ("bra.camp.mineiro", "Mineiro", True),
+              ("bra.camp.gaucho", "Gaúcho", True),
+              ("bra.copa_do_nordeste", "Copa Nordeste", True),
+              ("conmebol.libertadores", "Libertadores", True),
+              ("conmebol.sudamericana", "Sul-Americana", True),
               ("conmebol.america", "Copa América", True),
-              ("fifa.worldq.conmebol", "Eliminatórias Sul-Americanas", True),
-              ("fifa.world", "Copa do Mundo FIFA", True),
-              ("uefa.champions", "UEFA Champions League", True),
-              ("uefa.europa", "UEFA Europa League", True),
-              ("uefa.europa.conf", "UEFA Conference League", True),
+              ("fifa.worldq.conmebol", "Eliminatórias", True),
+              ("fifa.world", "Copa do Mundo", True),
+              ("uefa.champions", "Champions", True),
+              ("uefa.europa", "Europa League", True),
+              ("uefa.europa.conf", "Conference", True),
               ("eng.1", "Premier League", True),
-              ("eng.2", "Championship (Inglaterra)", False),
+              ("eng.2", "Championship", False),
               ("eng.fa", "FA Cup", True),
-              ("eng.league_cup", "Copa da Liga Inglesa", True),
+              ("eng.league_cup", "Copa da Liga", True),
               ("esp.1", "LaLiga", True),
               ("esp.copa_del_rey", "Copa do Rei", True),
-              ("ita.1", "Serie A (Itália)", True),
+              ("ita.1", "Serie A Itália", True),
               ("ita.coppa_italia", "Coppa Italia", True),
               ("ger.1", "Bundesliga", True),
               ("fra.1", "Ligue 1", True),
               ("por.1", "Liga Portugal", True),
-              ("sco.1", "Premiership (Escócia)", False),
+              ("sco.1", "Escócia", False),
               ("ksa.1", "Liga Saudita", True),
               ("usa.1", "MLS", True),
               ("mex.1", "Liga MX", False),
               ("arg.1", "Liga Argentina", False),
-              ("club.friendly", "Amistoso Internacional", False),
+              ("club.friendly", "Amistoso", False),
           ]
+
+          def encurtar_time(nome):
+              trocas = {
+                  "Manchester United": "Man. United",
+                  "Manchester City": "Man. City",
+                  "Nottingham Forest": "Nottingham",
+                  "Newcastle United": "Newcastle",
+                  "Wolverhampton Wanderers": "Wolves",
+                  "Brighton & Hove Albion": "Brighton",
+                  "Tottenham Hotspur": "Tottenham",
+                  "West Ham United": "West Ham",
+                  "AFC Bournemouth": "Bournemouth",
+                  "Sheffield United": "Sheffield Utd",
+                  "Atlético de Madrid": "Atl. Madrid",
+                  "Athletico Paranaense": "Athletico-PR",
+                  "Atlético Mineiro": "Atlético-MG",
+                  "Red Bull Bragantino": "RB Bragantino",
+              }
+              return trocas.get(nome, nome)
 
           itens = []
           vistos = set()
@@ -89,8 +108,12 @@ jobs:
                   if len(competitors) < 2:
                       continue
 
-                  home = next((c["team"]["displayName"] for c in competitors if c.get("homeAway") == "home"), competitors[0]["team"]["displayName"])
-                  away = next((c["team"]["displayName"] for c in competitors if c.get("homeAway") == "away"), competitors[1]["team"]["displayName"])
+                  c_home = next((c for c in competitors if c.get("homeAway") == "home"), competitors[0])
+                  c_away = next((c for c in competitors if c.get("homeAway") == "away"), competitors[1])
+
+                  home = encurtar_time(c_home["team"].get("shortDisplayName") or c_home["team"]["displayName"])
+                  away = encurtar_time(c_away["team"].get("shortDisplayName") or c_away["team"]["displayName"])
+                  logo_home = c_home["team"].get("logo") or ""
 
                   data_str = ev.get("date") or ""
                   try:
@@ -99,18 +122,17 @@ jobs:
                       if dt_br.strftime("%Y-%m-%d") != hoje_iso:
                           continue
                       hora_br = dt_br.strftime("%H:%M")
-                      hora_utc = dt_utc.strftime("%H:%M:%S")
                   except Exception:
                       hora_br = "00:00"
-                      hora_utc = "00:00:00"
 
                   itens.append({
                       "horario": hora_br,
                       "partida": f"{home} x {away}",
                       "strHomeTeam": home,
                       "strAwayTeam": away,
-                      "strTime": hora_utc,
+                      "strTime": hora_br,
                       "strLeague": nome_liga,
+                      "logo": logo_home,
                       "prioridade": prio
                   })
 
