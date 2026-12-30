@@ -24,7 +24,6 @@ jobs:
           hoje_iso = agora_br.strftime('%Y-%m-%d')
           hoje_espn = agora_br.strftime('%Y%m%d')
 
-          # Slugs oficiais das principais ligas na API publica da ESPN
           ligas = [
               ("bra.1", "Brasileirão Série A", True),
               ("bra.2", "Brasileirão Série B", True),
