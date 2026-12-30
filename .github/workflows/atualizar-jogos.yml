@@ -1,0 +1,79 @@
+name: Atualizar Jogos Digitech TV
+
+on:
+  schedule:
+    - cron: '0 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-jogos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Buscar jogos do dia
+        run: |
+          python3 - << 'EOF'
+          import json, urllib.request
+          from datetime import datetime, timezone, timedelta
+
+          tz_br = timezone(timedelta(hours=-3))
+          hoje = datetime.now(tz_br).strftime('%Y-%m-%d')
+          host = "www" + ".thesportsdb.com"
+          path = "/api/v1/json/123/eventsday.php?d="
+          url = f"https://{host}{path}{hoje}&s=Soccer"
+
+          ligas_prio = [
+              "brazil", "brasileir", "serie a", "serie b", "copa do brasil", "supercopa",
+              "paulista", "carioca", "mineiro", "gaucho", "pernambucano", "baiano",
+              "cearense", "paranaense", "catarinense", "goiano", "nordeste", "copinha",
+              "libertadores", "sudamericana", "sul-americana", "recopa", "copa america",
+              "world cup", "eliminatorias", "qualifiers",
+              "champions league", "europa league", "conference league",
+              "english premier league", "fa cup", "efl cup", "carabao",
+              "la liga", "copa del rey", "italian serie a", "coppa italia",
+              "bundesliga", "ligue 1", "primeira liga", "saudi", "mls"
+          ]
+
+          req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 DigitechTV/2.0"})
+          with urllib.request.urlopen(req, timeout=15) as r:
+              data = json.loads(r.read().decode("utf-8"))
+
+          todos = []
+          for ev in (data.get("events") or []):
+              if ev.get("strHomeTeam") and ev.get("strAwayTeam"):
+                  hora_utc = ev.get("strTime") or "00:00:00"
+                  try:
+                      dt = datetime.strptime(f"{hoje} {hora_utc[:8]}", "%Y-%m-%d %H:%M:%S").replace(tzinfo=timezone.utc)
+                      hora_br = dt.astimezone(tz_br).strftime("%H:%M")
+                  except Exception:
+                      hora_br = "00:00"
+                  liga = ev.get("strLeague") or "Futebol"
+                  prio = any(k in liga.lower() for k in ligas_prio)
+                  todos.append({
+                      "horario": hora_br,
+                      "partida": f"{ev['strHomeTeam']} x {ev['strAwayTeam']}",
+                      "strHomeTeam": ev["strHomeTeam"],
+                      "strAwayTeam": ev["strAwayTeam"],
+                      "strTime": hora_utc,
+                      "strLeague": liga,
+                      "prioridade": prio
+                  })
+
+          nacionais = [j for j in todos if j["prioridade"]]
+          itens = nacionais if nacionais else todos
+          itens.sort(key=lambda x: x["horario"])
+
+          if itens:
+              saida = {"ok": True, "data": hoje, "total": len(itens), "events": itens, "itens": itens}
+              with open("jogos.json", "w", encoding="utf-8") as f:
+                  json.dump(saida, f, ensure_ascii=False, indent=2)
+          EOF
+      - name: Salvar jogos.json
+        run: |
+          git config user.name "DigitechTV Bot"
+          git config user.email "bot@digitechtv.com.br"
+          git add jogos.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Atualizar jogos.json" && git push)
