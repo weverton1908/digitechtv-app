@@ -1,7 +1,7 @@
 {
   "ok": true,
   "data": "2026-12-30",
-  "total": 3,
+  "total": 4,
   "events": [
     {
       "horario": "14:45",
@@ -10,7 +10,7 @@
       "strAwayTeam": "Maccabi Netanya",
       "strTime": "17:45:00",
       "strLeague": "Israeli Premier League",
-      "prioridade": false
+      "prioridade": true
     },
     {
       "horario": "15:00",
@@ -19,7 +19,7 @@
       "strAwayTeam": "Hapoel Tel-Aviv",
       "strTime": "18:00:00",
       "strLeague": "Israeli Premier League",
-      "prioridade": false
+      "prioridade": true
     },
     {
       "horario": "15:30",
@@ -28,7 +28,16 @@
       "strAwayTeam": "Hapoel Be'er Sheva",
       "strTime": "18:30:00",
       "strLeague": "Israeli Premier League",
-      "prioridade": false
+      "prioridade": true
+    },
+    {
+      "horario": "16:30",
+      "partida": "Manchester United x Sunderland",
+      "strHomeTeam": "Manchester United",
+      "strAwayTeam": "Sunderland",
+      "strTime": "19:30:00",
+      "strLeague": "English Premier League",
+      "prioridade": true
     }
   ],
   "itens": [
@@ -39,7 +48,7 @@
       "strAwayTeam": "Maccabi Netanya",
       "strTime": "17:45:00",
       "strLeague": "Israeli Premier League",
-      "prioridade": false
+      "prioridade": true
     },
     {
       "horario": "15:00",
@@ -48,7 +57,7 @@
       "strAwayTeam": "Hapoel Tel-Aviv",
       "strTime": "18:00:00",
       "strLeague": "Israeli Premier League",
-      "prioridade": false
+      "prioridade": true
     },
     {
       "horario": "15:30",
@@ -57,7 +66,16 @@
       "strAwayTeam": "Hapoel Be'er Sheva",
       "strTime": "18:30:00",
       "strLeague": "Israeli Premier League",
-      "prioridade": false
+      "prioridade": true
+    },
+    {
+      "horario": "16:30",
+      "partida": "Manchester United x Sunderland",
+      "strHomeTeam": "Manchester United",
+      "strAwayTeam": "Sunderland",
+      "strTime": "19:30:00",
+      "strLeague": "English Premier League",
+      "prioridade": true
     }
   ]
 }
