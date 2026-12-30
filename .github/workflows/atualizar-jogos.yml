@@ -24,7 +24,8 @@ jobs:
           hoje_iso = agora_br.strftime('%Y-%m-%d')
           hoje_espn = agora_br.strftime('%Y%m%d')
 
-          base_api = "https://espn.com"
+          host = "site.api." + "espn.com"
+          base_api = f"https://{host}/apis/site/v2/sports/soccer"
 
           ligas = [
               ("bra.1", "Brasileirão Série A", True),
