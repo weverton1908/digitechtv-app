@@ -5,20 +5,22 @@
   "events": [
     {
       "horario": "16:30",
-      "partida": "Coventry City x Brentford",
-      "strHomeTeam": "Coventry City",
+      "partida": "Coventry x Brentford",
+      "strHomeTeam": "Coventry",
       "strAwayTeam": "Brentford",
-      "strTime": "19:30:00",
+      "strTime": "16:30",
       "strLeague": "Premier League",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
       "prioridade": true
     },
     {
       "horario": "16:30",
-      "partida": "Crystal Palace x AFC Bournemouth",
-      "strHomeTeam": "Crystal Palace",
-      "strAwayTeam": "AFC Bournemouth",
-      "strTime": "19:30:00",
+      "partida": "C Palace x Bournemouth",
+      "strHomeTeam": "C Palace",
+      "strAwayTeam": "Bournemouth",
+      "strTime": "16:30",
       "strLeague": "Premier League",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
       "prioridade": true
     },
     {
@@ -26,26 +28,29 @@
       "partida": "Fulham x Arsenal",
       "strHomeTeam": "Fulham",
       "strAwayTeam": "Arsenal",
-      "strTime": "19:30:00",
+      "strTime": "16:30",
       "strLeague": "Premier League",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
       "prioridade": true
     },
     {
       "horario": "16:30",
-      "partida": "Manchester United x Sunderland",
-      "strHomeTeam": "Manchester United",
+      "partida": "Man Utd x Sunderland",
+      "strHomeTeam": "Man Utd",
       "strAwayTeam": "Sunderland",
-      "strTime": "19:30:00",
+      "strTime": "16:30",
       "strLeague": "Premier League",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
       "prioridade": true
     },
     {
       "horario": "16:30",
-      "partida": "Newcastle United x Nottingham Forest",
-      "strHomeTeam": "Newcastle United",
-      "strAwayTeam": "Nottingham Forest",
-      "strTime": "19:30:00",
+      "partida": "Newcastle x Nottm Forest",
+      "strHomeTeam": "Newcastle",
+      "strAwayTeam": "Nottm Forest",
+      "strTime": "16:30",
       "strLeague": "Premier League",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
       "prioridade": true
     },
     {
@@ -53,17 +58,19 @@
       "partida": "Aston Villa x Liverpool",
       "strHomeTeam": "Aston Villa",
       "strAwayTeam": "Liverpool",
-      "strTime": "20:15:00",
+      "strTime": "17:15",
       "strLeague": "Premier League",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
       "prioridade": true
     },
     {
       "horario": "17:15",
-      "partida": "Ipswich Town x Chelsea",
-      "strHomeTeam": "Ipswich Town",
+      "partida": "Ipswich x Chelsea",
+      "strHomeTeam": "Ipswich",
       "strAwayTeam": "Chelsea",
-      "strTime": "20:15:00",
+      "strTime": "17:15",
       "strLeague": "Premier League",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
       "prioridade": true
     },
     {
@@ -71,35 +78,39 @@
       "partida": "Estoril x Alverca",
       "strHomeTeam": "Estoril",
       "strAwayTeam": "Alverca",
-      "strTime": "20:15:00",
+      "strTime": "17:15",
       "strLeague": "Liga Portugal",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png",
       "prioridade": true
     },
     {
       "horario": "10:00",
-      "partida": "Juventude x Hercílio Luz",
+      "partida": "Juventude x Hercílio",
       "strHomeTeam": "Juventude",
-      "strAwayTeam": "Hercílio Luz",
-      "strTime": "13:00:00",
-      "strLeague": "Amistoso Internacional",
+      "strAwayTeam": "Hercílio",
+      "strTime": "10:00",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6270.png",
       "prioridade": false
     },
     {
       "horario": "15:00",
-      "partida": "América Mineiro x Democrata SL",
-      "strHomeTeam": "América Mineiro",
+      "partida": "América-MG x Democrata SL",
+      "strHomeTeam": "América-MG",
       "strAwayTeam": "Democrata SL",
-      "strTime": "18:00:00",
-      "strLeague": "Amistoso Internacional",
+      "strTime": "15:00",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6154.png",
       "prioridade": false
     },
     {
       "horario": "15:00",
-      "partida": "Tijuana x FC Juárez",
+      "partida": "Tijuana x Juárez",
       "strHomeTeam": "Tijuana",
-      "strAwayTeam": "FC Juárez",
-      "strTime": "18:00:00",
-      "strLeague": "Amistoso Internacional",
+      "strAwayTeam": "Juárez",
+      "strTime": "15:00",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10125.png",
       "prioridade": false
     },
     {
@@ -107,17 +118,19 @@
       "partida": "CSA x América SE",
       "strHomeTeam": "CSA",
       "strAwayTeam": "América SE",
-      "strTime": "18:15:00",
-      "strLeague": "Amistoso Internacional",
+      "strTime": "15:15",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7531.png",
       "prioridade": false
     },
     {
       "horario": "15:30",
-      "partida": "Botafogo PB x Santa Cruz de Natal",
+      "partida": "Botafogo PB x SC de Natal",
       "strHomeTeam": "Botafogo PB",
-      "strAwayTeam": "Santa Cruz de Natal",
-      "strTime": "18:30:00",
-      "strLeague": "Amistoso Internacional",
+      "strAwayTeam": "SC de Natal",
+      "strTime": "15:30",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17317.png",
       "prioridade": false
     },
     {
@@ -125,8 +138,9 @@
       "partida": "Sampaio Corrêa x Maranhao",
       "strHomeTeam": "Sampaio Corrêa",
       "strAwayTeam": "Maranhao",
-      "strTime": "19:00:00",
-      "strLeague": "Amistoso Internacional",
+      "strTime": "16:00",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4873.png",
       "prioridade": false
     },
     {
@@ -134,17 +148,19 @@
       "partida": "Aberdeen x Motherwell",
       "strHomeTeam": "Aberdeen",
       "strAwayTeam": "Motherwell",
-      "strTime": "19:45:00",
-      "strLeague": "Premiership (Escócia)",
+      "strTime": "16:45",
+      "strLeague": "Escócia",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/263.png",
       "prioridade": false
     },
     {
       "horario": "16:45",
-      "partida": "Dundee United x Celtic",
-      "strHomeTeam": "Dundee United",
+      "partida": "Dundee Utd x Celtic",
+      "strHomeTeam": "Dundee Utd",
       "strAwayTeam": "Celtic",
-      "strTime": "19:45:00",
-      "strLeague": "Premiership (Escócia)",
+      "strTime": "16:45",
+      "strLeague": "Escócia",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png",
       "prioridade": false
     },
     {
@@ -152,8 +168,9 @@
       "partida": "Hibernian x St Mirren",
       "strHomeTeam": "Hibernian",
       "strAwayTeam": "St Mirren",
-      "strTime": "19:45:00",
-      "strLeague": "Premiership (Escócia)",
+      "strTime": "16:45",
+      "strLeague": "Escócia",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png",
       "prioridade": false
     },
     {
@@ -161,8 +178,9 @@
       "partida": "Kilmarnock x Falkirk",
       "strHomeTeam": "Kilmarnock",
       "strAwayTeam": "Falkirk",
-      "strTime": "19:45:00",
-      "strLeague": "Premiership (Escócia)",
+      "strTime": "16:45",
+      "strLeague": "Escócia",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/260.png",
       "prioridade": false
     },
     {
@@ -170,17 +188,19 @@
       "partida": "Rangers x Dundee",
       "strHomeTeam": "Rangers",
       "strAwayTeam": "Dundee",
-      "strTime": "19:45:00",
-      "strLeague": "Premiership (Escócia)",
+      "strTime": "16:45",
+      "strLeague": "Escócia",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png",
       "prioridade": false
     },
     {
       "horario": "16:45",
-      "partida": "St Johnstone x Heart of Midlothian",
+      "partida": "St Johnstone x Hearts",
       "strHomeTeam": "St Johnstone",
-      "strAwayTeam": "Heart of Midlothian",
-      "strTime": "19:45:00",
-      "strLeague": "Premiership (Escócia)",
+      "strAwayTeam": "Hearts",
+      "strTime": "16:45",
+      "strLeague": "Escócia",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/267.png",
       "prioridade": false
     },
     {
@@ -188,8 +208,9 @@
       "partida": "América x Santos",
       "strHomeTeam": "América",
       "strAwayTeam": "Santos",
-      "strTime": "20:00:00",
-      "strLeague": "Amistoso Internacional",
+      "strTime": "17:00",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/227.png",
       "prioridade": false
     },
     {
@@ -197,8 +218,9 @@
       "partida": "Anápolis x Ceilândia",
       "strHomeTeam": "Anápolis",
       "strAwayTeam": "Ceilândia",
-      "strTime": "20:00:00",
-      "strLeague": "Amistoso Internacional",
+      "strTime": "17:00",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18424.png",
       "prioridade": false
     },
     {
@@ -206,8 +228,9 @@
       "partida": "ASA x Guarany SE",
       "strHomeTeam": "ASA",
       "strAwayTeam": "Guarany SE",
-      "strTime": "20:00:00",
-      "strLeague": "Amistoso Internacional",
+      "strTime": "17:00",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6196.png",
       "prioridade": false
     },
     {
@@ -215,8 +238,9 @@
       "partida": "Caxias do Sul x Passo Fundo",
       "strHomeTeam": "Caxias do Sul",
       "strAwayTeam": "Passo Fundo",
-      "strTime": "20:00:00",
-      "strLeague": "Amistoso Internacional",
+      "strTime": "17:00",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17131.png",
       "prioridade": false
     },
     {
@@ -224,35 +248,39 @@
       "partida": "Goiás x Aparecidense",
       "strHomeTeam": "Goiás",
       "strAwayTeam": "Aparecidense",
-      "strTime": "20:00:00",
-      "strLeague": "Amistoso Internacional",
+      "strTime": "17:00",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3395.png",
       "prioridade": false
     },
     {
       "horario": "17:00",
-      "partida": "Goiatuba EC x SE Gama",
-      "strHomeTeam": "Goiatuba EC",
+      "partida": "Goiatuba x SE Gama",
+      "strHomeTeam": "Goiatuba",
       "strAwayTeam": "SE Gama",
-      "strTime": "20:00:00",
-      "strLeague": "Amistoso Internacional",
+      "strTime": "17:00",
+      "strLeague": "Amistoso",
+      "logo": "",
       "prioridade": false
     },
     {
       "horario": "17:00",
-      "partida": "Ponte Preta x Uniao Barbarense",
+      "partida": "Ponte Preta x Barbarense",
       "strHomeTeam": "Ponte Preta",
-      "strAwayTeam": "Uniao Barbarense",
-      "strTime": "20:00:00",
-      "strLeague": "Amistoso Internacional",
+      "strAwayTeam": "Barbarense",
+      "strTime": "17:00",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3459.png",
       "prioridade": false
     },
     {
       "horario": "17:00",
-      "partida": "Tigres UANL x Club Jaiba Brava",
-      "strHomeTeam": "Tigres UANL",
-      "strAwayTeam": "Club Jaiba Brava",
-      "strTime": "20:00:00",
-      "strLeague": "Amistoso Internacional",
+      "partida": "Tigres x Jaiba Brava",
+      "strHomeTeam": "Tigres",
+      "strAwayTeam": "Jaiba Brava",
+      "strTime": "17:00",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/232.png",
       "prioridade": false
     },
     {
@@ -260,8 +288,9 @@
       "partida": "Uberlândia x CRAC",
       "strHomeTeam": "Uberlândia",
       "strAwayTeam": "CRAC",
-      "strTime": "20:00:00",
-      "strLeague": "Amistoso Internacional",
+      "strTime": "17:00",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9460.png",
       "prioridade": false
     },
     {
@@ -269,8 +298,9 @@
       "partida": "Ypiranga x São Luiz-RS",
       "strHomeTeam": "Ypiranga",
       "strAwayTeam": "São Luiz-RS",
-      "strTime": "21:30:00",
-      "strLeague": "Amistoso Internacional",
+      "strTime": "18:30",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4935.png",
       "prioridade": false
     },
     {
@@ -278,8 +308,9 @@
       "partida": "ABC x Campinense PB",
       "strHomeTeam": "ABC",
       "strAwayTeam": "Campinense PB",
-      "strTime": "22:00:00",
-      "strLeague": "Amistoso Internacional",
+      "strTime": "19:00",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9965.png",
       "prioridade": false
     },
     {
@@ -287,28 +318,31 @@
       "partida": "Treze x Palmeira",
       "strHomeTeam": "Treze",
       "strAwayTeam": "Palmeira",
-      "strTime": "23:00:00",
-      "strLeague": "Amistoso Internacional",
+      "strTime": "20:00",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4902.png",
       "prioridade": false
     }
   ],
   "itens": [
     {
       "horario": "16:30",
-      "partida": "Coventry City x Brentford",
-      "strHomeTeam": "Coventry City",
+      "partida": "Coventry x Brentford",
+      "strHomeTeam": "Coventry",
       "strAwayTeam": "Brentford",
-      "strTime": "19:30:00",
+      "strTime": "16:30",
       "strLeague": "Premier League",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
       "prioridade": true
     },
     {
       "horario": "16:30",
-      "partida": "Crystal Palace x AFC Bournemouth",
-      "strHomeTeam": "Crystal Palace",
-      "strAwayTeam": "AFC Bournemouth",
-      "strTime": "19:30:00",
+      "partida": "C Palace x Bournemouth",
+      "strHomeTeam": "C Palace",
+      "strAwayTeam": "Bournemouth",
+      "strTime": "16:30",
       "strLeague": "Premier League",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
       "prioridade": true
     },
     {
@@ -316,26 +350,29 @@
       "partida": "Fulham x Arsenal",
       "strHomeTeam": "Fulham",
       "strAwayTeam": "Arsenal",
-      "strTime": "19:30:00",
+      "strTime": "16:30",
       "strLeague": "Premier League",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
       "prioridade": true
     },
     {
       "horario": "16:30",
-      "partida": "Manchester United x Sunderland",
-      "strHomeTeam": "Manchester United",
+      "partida": "Man Utd x Sunderland",
+      "strHomeTeam": "Man Utd",
       "strAwayTeam": "Sunderland",
-      "strTime": "19:30:00",
+      "strTime": "16:30",
       "strLeague": "Premier League",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
       "prioridade": true
     },
     {
       "horario": "16:30",
-      "partida": "Newcastle United x Nottingham Forest",
-      "strHomeTeam": "Newcastle United",
-      "strAwayTeam": "Nottingham Forest",
-      "strTime": "19:30:00",
+      "partida": "Newcastle x Nottm Forest",
+      "strHomeTeam": "Newcastle",
+      "strAwayTeam": "Nottm Forest",
+      "strTime": "16:30",
       "strLeague": "Premier League",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
       "prioridade": true
     },
     {
@@ -343,17 +380,19 @@
       "partida": "Aston Villa x Liverpool",
       "strHomeTeam": "Aston Villa",
       "strAwayTeam": "Liverpool",
-      "strTime": "20:15:00",
+      "strTime": "17:15",
       "strLeague": "Premier League",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
       "prioridade": true
     },
     {
       "horario": "17:15",
-      "partida": "Ipswich Town x Chelsea",
-      "strHomeTeam": "Ipswich Town",
+      "partida": "Ipswich x Chelsea",
+      "strHomeTeam": "Ipswich",
       "strAwayTeam": "Chelsea",
-      "strTime": "20:15:00",
+      "strTime": "17:15",
       "strLeague": "Premier League",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
       "prioridade": true
     },
     {
@@ -361,35 +400,39 @@
       "partida": "Estoril x Alverca",
       "strHomeTeam": "Estoril",
       "strAwayTeam": "Alverca",
-      "strTime": "20:15:00",
+      "strTime": "17:15",
       "strLeague": "Liga Portugal",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png",
       "prioridade": true
     },
     {
       "horario": "10:00",
-      "partida": "Juventude x Hercílio Luz",
+      "partida": "Juventude x Hercílio",
       "strHomeTeam": "Juventude",
-      "strAwayTeam": "Hercílio Luz",
-      "strTime": "13:00:00",
-      "strLeague": "Amistoso Internacional",
+      "strAwayTeam": "Hercílio",
+      "strTime": "10:00",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6270.png",
       "prioridade": false
     },
     {
       "horario": "15:00",
-      "partida": "América Mineiro x Democrata SL",
-      "strHomeTeam": "América Mineiro",
+      "partida": "América-MG x Democrata SL",
+      "strHomeTeam": "América-MG",
       "strAwayTeam": "Democrata SL",
-      "strTime": "18:00:00",
-      "strLeague": "Amistoso Internacional",
+      "strTime": "15:00",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6154.png",
       "prioridade": false
     },
     {
       "horario": "15:00",
-      "partida": "Tijuana x FC Juárez",
+      "partida": "Tijuana x Juárez",
       "strHomeTeam": "Tijuana",
-      "strAwayTeam": "FC Juárez",
-      "strTime": "18:00:00",
-      "strLeague": "Amistoso Internacional",
+      "strAwayTeam": "Juárez",
+      "strTime": "15:00",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10125.png",
       "prioridade": false
     },
     {
@@ -397,17 +440,19 @@
       "partida": "CSA x América SE",
       "strHomeTeam": "CSA",
       "strAwayTeam": "América SE",
-      "strTime": "18:15:00",
-      "strLeague": "Amistoso Internacional",
+      "strTime": "15:15",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7531.png",
       "prioridade": false
     },
     {
       "horario": "15:30",
-      "partida": "Botafogo PB x Santa Cruz de Natal",
+      "partida": "Botafogo PB x SC de Natal",
       "strHomeTeam": "Botafogo PB",
-      "strAwayTeam": "Santa Cruz de Natal",
-      "strTime": "18:30:00",
-      "strLeague": "Amistoso Internacional",
+      "strAwayTeam": "SC de Natal",
+      "strTime": "15:30",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17317.png",
       "prioridade": false
     },
     {
@@ -415,8 +460,9 @@
       "partida": "Sampaio Corrêa x Maranhao",
       "strHomeTeam": "Sampaio Corrêa",
       "strAwayTeam": "Maranhao",
-      "strTime": "19:00:00",
-      "strLeague": "Amistoso Internacional",
+      "strTime": "16:00",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4873.png",
       "prioridade": false
     },
     {
@@ -424,17 +470,19 @@
       "partida": "Aberdeen x Motherwell",
       "strHomeTeam": "Aberdeen",
       "strAwayTeam": "Motherwell",
-      "strTime": "19:45:00",
-      "strLeague": "Premiership (Escócia)",
+      "strTime": "16:45",
+      "strLeague": "Escócia",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/263.png",
       "prioridade": false
     },
     {
       "horario": "16:45",
-      "partida": "Dundee United x Celtic",
-      "strHomeTeam": "Dundee United",
+      "partida": "Dundee Utd x Celtic",
+      "strHomeTeam": "Dundee Utd",
       "strAwayTeam": "Celtic",
-      "strTime": "19:45:00",
-      "strLeague": "Premiership (Escócia)",
+      "strTime": "16:45",
+      "strLeague": "Escócia",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png",
       "prioridade": false
     },
     {
@@ -442,8 +490,9 @@
       "partida": "Hibernian x St Mirren",
       "strHomeTeam": "Hibernian",
       "strAwayTeam": "St Mirren",
-      "strTime": "19:45:00",
-      "strLeague": "Premiership (Escócia)",
+      "strTime": "16:45",
+      "strLeague": "Escócia",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png",
       "prioridade": false
     },
     {
@@ -451,8 +500,9 @@
       "partida": "Kilmarnock x Falkirk",
       "strHomeTeam": "Kilmarnock",
       "strAwayTeam": "Falkirk",
-      "strTime": "19:45:00",
-      "strLeague": "Premiership (Escócia)",
+      "strTime": "16:45",
+      "strLeague": "Escócia",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/260.png",
       "prioridade": false
     },
     {
@@ -460,17 +510,19 @@
       "partida": "Rangers x Dundee",
       "strHomeTeam": "Rangers",
       "strAwayTeam": "Dundee",
-      "strTime": "19:45:00",
-      "strLeague": "Premiership (Escócia)",
+      "strTime": "16:45",
+      "strLeague": "Escócia",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png",
       "prioridade": false
     },
     {
       "horario": "16:45",
-      "partida": "St Johnstone x Heart of Midlothian",
+      "partida": "St Johnstone x Hearts",
       "strHomeTeam": "St Johnstone",
-      "strAwayTeam": "Heart of Midlothian",
-      "strTime": "19:45:00",
-      "strLeague": "Premiership (Escócia)",
+      "strAwayTeam": "Hearts",
+      "strTime": "16:45",
+      "strLeague": "Escócia",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/267.png",
       "prioridade": false
     },
     {
@@ -478,8 +530,9 @@
       "partida": "América x Santos",
       "strHomeTeam": "América",
       "strAwayTeam": "Santos",
-      "strTime": "20:00:00",
-      "strLeague": "Amistoso Internacional",
+      "strTime": "17:00",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/227.png",
       "prioridade": false
     },
     {
@@ -487,8 +540,9 @@
       "partida": "Anápolis x Ceilândia",
       "strHomeTeam": "Anápolis",
       "strAwayTeam": "Ceilândia",
-      "strTime": "20:00:00",
-      "strLeague": "Amistoso Internacional",
+      "strTime": "17:00",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18424.png",
       "prioridade": false
     },
     {
@@ -496,8 +550,9 @@
       "partida": "ASA x Guarany SE",
       "strHomeTeam": "ASA",
       "strAwayTeam": "Guarany SE",
-      "strTime": "20:00:00",
-      "strLeague": "Amistoso Internacional",
+      "strTime": "17:00",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6196.png",
       "prioridade": false
     },
     {
@@ -505,8 +560,9 @@
       "partida": "Caxias do Sul x Passo Fundo",
       "strHomeTeam": "Caxias do Sul",
       "strAwayTeam": "Passo Fundo",
-      "strTime": "20:00:00",
-      "strLeague": "Amistoso Internacional",
+      "strTime": "17:00",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17131.png",
       "prioridade": false
     },
     {
@@ -514,35 +570,39 @@
       "partida": "Goiás x Aparecidense",
       "strHomeTeam": "Goiás",
       "strAwayTeam": "Aparecidense",
-      "strTime": "20:00:00",
-      "strLeague": "Amistoso Internacional",
+      "strTime": "17:00",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3395.png",
       "prioridade": false
     },
     {
       "horario": "17:00",
-      "partida": "Goiatuba EC x SE Gama",
-      "strHomeTeam": "Goiatuba EC",
+      "partida": "Goiatuba x SE Gama",
+      "strHomeTeam": "Goiatuba",
       "strAwayTeam": "SE Gama",
-      "strTime": "20:00:00",
-      "strLeague": "Amistoso Internacional",
+      "strTime": "17:00",
+      "strLeague": "Amistoso",
+      "logo": "",
       "prioridade": false
     },
     {
       "horario": "17:00",
-      "partida": "Ponte Preta x Uniao Barbarense",
+      "partida": "Ponte Preta x Barbarense",
       "strHomeTeam": "Ponte Preta",
-      "strAwayTeam": "Uniao Barbarense",
-      "strTime": "20:00:00",
-      "strLeague": "Amistoso Internacional",
+      "strAwayTeam": "Barbarense",
+      "strTime": "17:00",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3459.png",
       "prioridade": false
     },
     {
       "horario": "17:00",
-      "partida": "Tigres UANL x Club Jaiba Brava",
-      "strHomeTeam": "Tigres UANL",
-      "strAwayTeam": "Club Jaiba Brava",
-      "strTime": "20:00:00",
-      "strLeague": "Amistoso Internacional",
+      "partida": "Tigres x Jaiba Brava",
+      "strHomeTeam": "Tigres",
+      "strAwayTeam": "Jaiba Brava",
+      "strTime": "17:00",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/232.png",
       "prioridade": false
     },
     {
@@ -550,8 +610,9 @@
       "partida": "Uberlândia x CRAC",
       "strHomeTeam": "Uberlândia",
       "strAwayTeam": "CRAC",
-      "strTime": "20:00:00",
-      "strLeague": "Amistoso Internacional",
+      "strTime": "17:00",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9460.png",
       "prioridade": false
     },
     {
@@ -559,8 +620,9 @@
       "partida": "Ypiranga x São Luiz-RS",
       "strHomeTeam": "Ypiranga",
       "strAwayTeam": "São Luiz-RS",
-      "strTime": "21:30:00",
-      "strLeague": "Amistoso Internacional",
+      "strTime": "18:30",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4935.png",
       "prioridade": false
     },
     {
@@ -568,8 +630,9 @@
       "partida": "ABC x Campinense PB",
       "strHomeTeam": "ABC",
       "strAwayTeam": "Campinense PB",
-      "strTime": "22:00:00",
-      "strLeague": "Amistoso Internacional",
+      "strTime": "19:00",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9965.png",
       "prioridade": false
     },
     {
@@ -577,8 +640,9 @@
       "partida": "Treze x Palmeira",
       "strHomeTeam": "Treze",
       "strAwayTeam": "Palmeira",
-      "strTime": "23:00:00",
-      "strLeague": "Amistoso Internacional",
+      "strTime": "20:00",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4902.png",
       "prioridade": false
     }
   ]
