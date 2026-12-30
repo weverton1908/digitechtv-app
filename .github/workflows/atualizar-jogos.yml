@@ -24,6 +24,8 @@ jobs:
           hoje_iso = agora_br.strftime('%Y-%m-%d')
           hoje_espn = agora_br.strftime('%Y%m%d')
 
+          base_api = "https://espn.com"
+
           ligas = [
               ("bra.1", "Brasileirão Série A", True),
               ("bra.2", "Brasileirão Série B", True),
@@ -65,7 +67,7 @@ jobs:
           vistos = set()
 
           for slug, nome_liga, prio in ligas:
-              url = f"https://espn.com{slug}/scoreboard?dates={hoje_espn}"
+              url = f"{base_api}/{slug}/scoreboard?dates={hoje_espn}"
               try:
                   req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 DigitechTV/2.0"})
                   with urllib.request.urlopen(req, timeout=10) as r:
