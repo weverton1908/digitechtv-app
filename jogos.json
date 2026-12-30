@@ -1,0 +1,63 @@
+{
+  "ok": true,
+  "data": "2026-12-30",
+  "total": 3,
+  "events": [
+    {
+      "horario": "14:45",
+      "partida": "Hapoel Haifa x Maccabi Netanya",
+      "strHomeTeam": "Hapoel Haifa",
+      "strAwayTeam": "Maccabi Netanya",
+      "strTime": "17:45:00",
+      "strLeague": "Israeli Premier League",
+      "prioridade": false
+    },
+    {
+      "horario": "15:00",
+      "partida": "Hapoel Ramat Gan x Hapoel Tel-Aviv",
+      "strHomeTeam": "Hapoel Ramat Gan",
+      "strAwayTeam": "Hapoel Tel-Aviv",
+      "strTime": "18:00:00",
+      "strLeague": "Israeli Premier League",
+      "prioridade": false
+    },
+    {
+      "horario": "15:30",
+      "partida": "Maccabi Tel Aviv x Hapoel Be'er Sheva",
+      "strHomeTeam": "Maccabi Tel Aviv",
+      "strAwayTeam": "Hapoel Be'er Sheva",
+      "strTime": "18:30:00",
+      "strLeague": "Israeli Premier League",
+      "prioridade": false
+    }
+  ],
+  "itens": [
+    {
+      "horario": "14:45",
+      "partida": "Hapoel Haifa x Maccabi Netanya",
+      "strHomeTeam": "Hapoel Haifa",
+      "strAwayTeam": "Maccabi Netanya",
+      "strTime": "17:45:00",
+      "strLeague": "Israeli Premier League",
+      "prioridade": false
+    },
+    {
+      "horario": "15:00",
+      "partida": "Hapoel Ramat Gan x Hapoel Tel-Aviv",
+      "strHomeTeam": "Hapoel Ramat Gan",
+      "strAwayTeam": "Hapoel Tel-Aviv",
+      "strTime": "18:00:00",
+      "strLeague": "Israeli Premier League",
+      "prioridade": false
+    },
+    {
+      "horario": "15:30",
+      "partida": "Maccabi Tel Aviv x Hapoel Be'er Sheva",
+      "strHomeTeam": "Maccabi Tel Aviv",
+      "strAwayTeam": "Hapoel Be'er Sheva",
+      "strTime": "18:30:00",
+      "strLeague": "Israeli Premier League",
+      "prioridade": false
+    }
+  ]
+}
