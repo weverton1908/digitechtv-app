@@ -235,16 +235,6 @@
     },
     {
       "horario": "17:00",
-      "partida": "Anápolis x Ceilândia",
-      "strHomeTeam": "Anápolis",
-      "strAwayTeam": "Ceilândia",
-      "strTime": "17:00",
-      "strLeague": "Amistoso",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18424.png",
-      "prioridade": false
-    },
-    {
-      "horario": "17:00",
       "partida": "Goiás x Aparecidense",
       "strHomeTeam": "Goiás",
       "strAwayTeam": "Aparecidense",
@@ -321,6 +311,16 @@
       "strTime": "20:00",
       "strLeague": "Amistoso",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4902.png",
+      "prioridade": false
+    },
+    {
+      "horario": "21:00",
+      "partida": "Anápolis x Ceilândia",
+      "strHomeTeam": "Anápolis",
+      "strAwayTeam": "Ceilândia",
+      "strTime": "21:00",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18424.png",
       "prioridade": false
     }
   ],
@@ -557,16 +557,6 @@
     },
     {
       "horario": "17:00",
-      "partida": "Anápolis x Ceilândia",
-      "strHomeTeam": "Anápolis",
-      "strAwayTeam": "Ceilândia",
-      "strTime": "17:00",
-      "strLeague": "Amistoso",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18424.png",
-      "prioridade": false
-    },
-    {
-      "horario": "17:00",
       "partida": "Goiás x Aparecidense",
       "strHomeTeam": "Goiás",
       "strAwayTeam": "Aparecidense",
@@ -643,6 +633,16 @@
       "strTime": "20:00",
       "strLeague": "Amistoso",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4902.png",
+      "prioridade": false
+    },
+    {
+      "horario": "21:00",
+      "partida": "Anápolis x Ceilândia",
+      "strHomeTeam": "Anápolis",
+      "strAwayTeam": "Ceilândia",
+      "strTime": "21:00",
+      "strLeague": "Amistoso",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18424.png",
       "prioridade": false
     }
   ]
